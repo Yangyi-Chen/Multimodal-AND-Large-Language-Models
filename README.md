@@ -829,6 +829,7 @@
 - **Data Engineering for Scaling Language Models to 128K Context;** Yao Fu et al
 - **How to Train Long-Context Language Models (Effectively);** Tianyu Gao et al
 - **Qwen2.5-1M Technical Report;** Qwen Team, Alibaba Group
+- **Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization;** Shaohua Duan, Pengcheng Huang, Xinze Li et al; ACL 2026 (Oral). Treats long-context chunks as bandit arms to sample informative chunks and construct high-quality, diverse preference pairs for long-context DPO. [paper](https://aclanthology.org/2026.acl-long.161/) [code](https://github.com/NEUIR/LongMab-PO) [project page](https://passionate11.github.io/LongMab-PO-project-page/)
 
 
 
